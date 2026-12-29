@@ -1,0 +1,6 @@
+version: "2"
+linters:
+  exclusions:
+    # v1 skipped unchecked Close/Fprint errors by default; v2 needs it stated.
+    presets:
+      - std-error-handling
